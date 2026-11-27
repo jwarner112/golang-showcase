@@ -1,21 +1,22 @@
 services:
-    ministack:
-        image: ministackorg/ministack:latest
-        ports:
-            - "4566:4566"
-        volumes:
-            - /var/run/docker.sock:/var/run/docker.sock
-            - s3:/tmp/ministack-data/s3
-            - state:/tmp/ministack-state
-        environment:
-            - REDIS_HOST=redis
-            - REDIS_PORT=6379
-            - PERSIST_STATE=1
-            - STATE_DIR=/tmp/ministack-state
-            - RDS_PERSIST=1
-            - RDS_TMPFS_SIZE=1g
-            - S3_PERSIST=1
-            - S3_DATA_DIR=/tmp/ministack-data/s3
+
+  ministack:
+    image: ministackorg/ministack:latest
+    ports:
+      - "4566:4566"
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - s3:/tmp/ministack-data/s3
+      - state:/tmp/ministack-state
+    environment:
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - PERSIST_STATE=1
+      - STATE_DIR=/tmp/ministack-state
+      - RDS_PERSIST=1
+      - RDS_TMPFS_SIZE=1g
+      - S3_PERSIST=1
+      - S3_DATA_DIR=/tmp/ministack-data/s3
 
 volumes:
     s3:
