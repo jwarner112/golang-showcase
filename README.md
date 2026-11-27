@@ -39,22 +39,22 @@ This will also play nicely with IDEs that try to provide a helpful warning for s
 
 Things that I want or have done and would like to showcase in particular
 
-[ ] - Local-first development with prod-level deployment configuration on k8s
-[ ] - Long-term data storage via [Postgres][3hj]
-[ ] - Short-term caching via [Redis][8rf]
-[ ] - Integration with a Cloud infra provider (for local, [Ministack][5yh])
-[ ] - Benchmarking tooling
-[ ] - a demonstration of mastery of concurrency in Go
-[ ] - a demonstration of working with job queues (probably via [River][xi3])
-[ ] - Minify Frontend response bodies before send
-[ ] - Properly leverage gzip and other encoding subtools
-[ ] - Fault Tolerance and Graceful Shutdown (perhaps Chaos Monkey?)
-[ ] - Hot Reload of Configuration
-[ ] - 90%+ Test Coverage, ideally 100%
-[ ] - A full, comprehensive linter configuration
-[ ] - RED metrics on an Observability platform of some kind
-[ ] - CI/CD via GitHub Actions
-[ ] - An AI instruction set to make the code that improves the state of the repo
+- [ ] Local-first development with prod-level deployment configuration on k8s
+- [ ] Long-term data storage via [Postgres][3hj]
+- [ ] Short-term caching via [Redis][8rf]
+- [ ] Integration with a Cloud infra provider (for local, [Ministack][5yh])
+- [ ] Benchmarking tooling
+- [ ] a demonstration of mastery of concurrency in Go
+- [ ] a demonstration of working with job queues (probably via [River][xi3])
+- [ ] Minify Frontend response bodies before send
+- [ ] Properly leverage gzip and other encoding subtools
+- [ ] Fault Tolerance and Graceful Shutdown (perhaps Chaos Monkey?)
+- [ ] Hot Reload of Configuration
+- [ ] 90%+ Test Coverage, ideally 100%
+- [ ] A full, comprehensive linter configuration
+- [ ] RED metrics on an Observability platform of some kind
+- [ ] CI/CD via GitHub Actions
+- [ ] An AI instruction set to make the code that improves the state of the repo
 
 <!-- Links -->
 
