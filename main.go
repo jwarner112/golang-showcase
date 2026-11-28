@@ -1,7 +1,15 @@
 package main
 
-import "fmt"
+import (
+	"context"
+	"log"
+	"os"
+
+	"github.com/jwarner112/showcase/cmd"
+)
 
 func main() {
-	fmt.Println("Hello, World!")
+	if err := cmd.App.Run(context.Background(), os.Args); err != nil {
+		log.Fatal(err)
+	}
 }
