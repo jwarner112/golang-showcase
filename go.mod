@@ -1,9 +1,10 @@
-module github.com/jwarner112/showcase
+module github.com/jwarner112/golang-showcase
 
 go 1.26.5
 
 require (
 	github.com/jackc/pgx/v5 v5.13.0
+	github.com/sethvargo/go-envconfig v1.4.3
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli/v3 v3.14.0
 )

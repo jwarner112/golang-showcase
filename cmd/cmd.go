@@ -1,7 +1,7 @@
 package cmd
 
 import (
-	"github.com/jwarner112/showcase/cmd/devtools"
+	"github.com/jwarner112/golang-showcase/cmd/devtools"
 
 	cli "github.com/urfave/cli/v3"
 )

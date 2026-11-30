@@ -5,7 +5,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/jwarner112/showcase/cmd"
+	"github.com/jwarner112/golang-showcase/cmd"
 )
 
 func main() {
