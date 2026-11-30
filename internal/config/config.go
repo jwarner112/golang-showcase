@@ -23,7 +23,7 @@ func Must(ctx context.Context) *Config {
 
 func New(ctx context.Context) (*Config, error) {
 	cfg := &Config{}
-	if err := envconfig.Process(ctx, &cfg); err != nil {
+	if err := envconfig.Process(ctx, cfg); err != nil {
 		return nil, fmt.Errorf("%w: %w", wellknown.ErrConfig, err)
 	}
 	return cfg, nil
